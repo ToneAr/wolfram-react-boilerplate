@@ -119,7 +119,7 @@
 		"@types/detect-port": "^1.3.5",
 		"core-js": "^3.32.2",
 		"detect-port": "^1.5.1",
-		"electron": "31.5.0",
+		"electron": "42.11.16",
 		"electron-builder": "^24.13.3",
 		"electron-devtools-installer": "^3.2.0",
 		"electron-packager": "^17.1.2",
